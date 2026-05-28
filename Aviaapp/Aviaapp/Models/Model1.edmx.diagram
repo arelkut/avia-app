@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ec54dd049b5b46fbbc186e1e58bb3f84" Name="Diagram1" ZoomLevel="71">
+        <EntityTypeShape EntityType="Session5TestModel.Aircrafts" Width="1.5" PointX="5.25" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Airports" Width="1.5" PointX="3" PointY="1.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Amenities" Width="1.5" PointX="5.25" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.AmenitiesTickets" Width="1.5" PointX="5.25" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.CabinTypes" Width="1.5" PointX="7.5" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Countries" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Offices" Width="1.5" PointX="3" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.PaymentLog" Width="1.5" PointX="9.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.QuestionOptions" Width="1.5" PointX="12" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Questions" Width="1.5" PointX="9.75" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Roles" Width="1.5" PointX="11.625" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Routes" Width="1.5" PointX="5.25" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Schedules" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Tickets" Width="1.5" PointX="9.75" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Session5TestModel.Users" Width="1.5" PointX="7.5" PointY="6.125" IsExpanded="true" />
+        <AssociationConnector Association="Session5TestModel.FK_Schedule_AirCraft" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_AirPort_Country" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Routes_Airports" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Routes_Airports1" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Ticket_TravelClass" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Office_Country" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_QuestionOption_Question" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Schedule_Routes" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Ticket_Schedule" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.FK_Ticket_User" ManuallyRouted="false" />
+        <AssociationConnector Association="Session5TestModel.AmenitiesCabinType" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
